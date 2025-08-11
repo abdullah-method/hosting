@@ -1,0 +1,16 @@
+:root { --accent: #ff7a18; --muted: #666; }
+* { box-sizing: border-box; font-family: system-ui,Segoe UI,Roboto,Arial; }
+body { background: #f7f7f9; color: #111; padding: 24px; }
+.wrap { max-width: 720px; margin: 0 auto; background: #fff; padding: 20px; border-radius: 12px; box-shadow: 0 8px 30px rgba(0,0,0,0.06); }
+h1 { margin: 0 0 12px; }
+.file-drop { display: flex; align-items: center; justify-content: center; border: 2px dashed #e6e6ea; padding: 30px; border-radius: 10px; cursor: pointer; transition: 0.15s; }
+.file-drop input { display: none; }
+.file-drop:hover { border-color: var(--accent); }
+.controls { display: flex; gap: 8px; margin-top: 12px; }
+.controls input { flex: 1; padding: 8px; border: 1px solid #e4e4e8; border-radius: 8px; }
+.controls button { padding: 8px 14px; border-radius: 8px; border: 0; background: var(--accent); color: white; cursor: pointer; }
+.hidden { display: none; }
+#uploadedList img { max-width: 160px; max-height: 120px; border-radius: 6px; display: block; }
+.note { font-size: 13px; color: var(--muted); }
+.recent-item { display: flex; gap: 10px; align-items: center; margin: 8px 0; }
+.recent-item img { width: 64px; height: 48px; object-fit: cover; border-radius: 6px; }

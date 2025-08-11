@@ -1,0 +1,34 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Advanced Image Uploader</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="wrap">
+    <h1>Advanced Image Uploader</h1>
+    <form id="uploadForm">
+      <label class="file-drop" for="fileInput">
+        <input id="fileInput" type="file" name="image" accept="image/*">
+        <span>Click or drop an image here</span>
+      </label>
+      <div class="controls">
+        <input type="text" id="uploader" name="uploader" placeholder="Uploader name (optional)">
+        <button type="submit">Upload</button>
+      </div>
+    </form>
+
+    <section id="result" class="hidden">
+      <h2>Uploaded</h2>
+      <div id="uploadedList"></div>
+      <p class="note">URL will be shown and temporarily saved to local cookie (10 minutes).</p>
+    </section>
+
+    <section id="recent">
+      <h2>Recent (from cookie)</h2>
+      <ul id="recentList"></ul>
+    </section>
+  </main>
+  <script src="script.js"></script>
+
+</body></html>
